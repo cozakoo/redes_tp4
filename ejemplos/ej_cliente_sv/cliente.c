@@ -18,7 +18,7 @@ int main(int argc, char *argv[]) {
     if (argc < 2) {
         fprintf(stderr, "Uso: %s hola como estas\n", argv[0]);
         exit(EXIT_FAILURE);
-    }
+    }   
 
     // 2. CONCATENACIÓN: Unificar todos los argumentos en el buffer de mensaje
     char mensaje[BUFSIZE];

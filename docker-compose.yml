@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  server:
+    build: .
+    container_name: cftp-server
+    ports:
+      - "8888:8888"
+    environment:
+      - PORT=8888
+    networks:
+      - cftp-network
+    restart: unless-stopped
+    volumes:
+      - ./server/logs:/app/logs
+
+networks:
+  cftp-network:
+    driver: bridge
